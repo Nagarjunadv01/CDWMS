@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "xyz.appmaker.beuyek",
+      "sha256_cert_fingerprints": ["02:63:AB:84:97:00:23:7A:88:D1:DE:D7:6D:90:BF:4F:04:F4:39:96:2B:70:4D:1C:0C:DA:59:AD:3D:58:44:C4"]
+    }
+  }
+]
